@@ -2,13 +2,14 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "134",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-10T06:00:19.732Z",
+  "checkedAt": "2026-12-11T06:00:19.746Z",
   "health": {
     "status": "ok",
-    "at": "2026-12-10T06:00:19.732Z"
+    "at": "2026-12-11T06:00:19.746Z"
   },
   "intent": null,
   "launched": false,
+  "creatorFeeRecipient": null,
   "gates": [
     {
       "gate": "health",
@@ -132,5 +133,5 @@
     "WARNING proofs: UNKNOWN - its latest artifact's proof is not public",
     "WARNING artifact_live: UNKNOWN - no artifact link was opened (no intent.md yet, or it did not answer in time)"
   ],
-  "hash": "4b058201fb7f77b82e43611e814b235a2df5a48b6beaebb9f544904adc96ac31"
+  "hash": "77d9cdc614f796274907140d4a8aaf1e043a205ebdc4daf76aadeb5ac58befc6"
 }
